@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!-- COMMON:head START (편집은 partials/head.html에서) -->
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T4PW649N');</script>
+<!-- End Google Tag Manager -->
+<meta name="naver-site-verification" content="d32a98e149cef62dd3e5958023e512076085f2db" />
+<!-- COMMON:head END -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>가볍게 기록하고, 내 PC에 저장하는 메모 앱 My Memo | Tigrelli Blog</title>
+<meta name="description" content="Windows 메모장의 간편함에 왼쪽 폴더 목록과 이미지 붙여넣기를 더한 개인용 메모 앱 My Memo v1.0.0을 소개합니다. 로그인도 인터넷도 필요 없고, 메모는 내 폴더에 .md 파일로 저장됩니다. 설치 파일과 사용 설명서를 받을 수 있습니다.">
+<meta property="og:title" content="가볍게 기록하고, 내 PC에 저장하는 메모 앱 My Memo | Tigrelli Blog">
+<meta property="og:description" content="Windows 메모장의 간편함에 왼쪽 폴더 목록과 이미지 붙여넣기를 더한 개인용 메모 앱 My Memo v1.0.0을 소개합니다. 로그인도 인터넷도 필요 없고, 메모는 내 폴더에 .md 파일로 저장됩니다. 설치 파일과 사용 설명서를 받을 수 있습니다.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blog.tigrelli.com/posts/2026-11-22-my-memo-app.html">
+<meta property="og:image" content="https://blog.tigrelli.com/assets/images/2026-11-22-my-memo-app-cover.webp">
+<link rel="canonical" href="https://blog.tigrelli.com/posts/2026-11-22-my-memo-app.html">
+<link rel="icon" href="/assets/images/favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon/favicon-48x48.png">
+<link rel="apple-touch-icon" href="/assets/images/favicon/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "가볍게 기록하고, 내 PC에 저장하는 메모 앱 My Memo",
+  "description": "Windows 메모장의 간편함에 왼쪽 폴더 목록과 이미지 붙여넣기를 더한 개인용 메모 앱 My Memo v1.0.0을 소개합니다. 로그인도 인터넷도 필요 없고, 메모는 내 폴더에 .md 파일로 저장됩니다. 설치 파일과 사용 설명서를 받을 수 있습니다.",
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-22",
+  "image": "https://blog.tigrelli.com/assets/images/2026-11-22-my-memo-app-cover.webp",
+  "author": { "@type": "Person", "name": "Tigrelli", "url": "https://tigrelli.com/about.html" },
+  "publisher": { "@type": "Person", "name": "Tigrelli" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://blog.tigrelli.com/posts/2026-11-22-my-memo-app.html" },
+  "keywords": "My Memo, 메모앱, Windows, 바이브코딩, ClaudeCode, 개인프로젝트"
+}
+</script>
+</head>
+<body class="blog-theme">
+<!-- COMMON:body-start START (편집은 partials/body-start.html에서) -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T4PW649N"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- COMMON:body-start END -->
+<div id="site-header"></div>
+
+<main>
+  <div class="container">
+    <p class="detail-breadcrumb"><a href="/">블로그</a> &gt; <a href="/list.html">글 목록</a> &gt; 가볍게 기록하고, 내 PC에 저장하는 메모 앱 My Memo</p>
+
+    <section class="section detail-hero">
+      <div class="post-card-meta">
+        <span class="post-category">경험</span>
+        <span class="post-card-readtime">5분 읽기</span>
+      </div>
+      <h1 class="page-title">가볍게 기록하고, 내 PC에 저장하는 메모 앱 My Memo</h1>
+
+      <div class="post-byline">
+        <span><strong>Tigrelli</strong> &middot; 2026-11-22</span>
+        <button type="button" class="post-share-btn">공유하기</button>
+      </div>
+
+      <div class="detail-cover">
+        <img src="/assets/images/2026-11-22-my-memo-app-cover.webp" alt="My Memo 소개 이미지: '가볍게 기록하고, 내 PC에 저장하다' 문구와 Windows 개인 메모 앱 v1.0.0, 폴더 목록과 '가을 여행 계획' 메모가 열린 앱 화면" class="detail-cover-img" width="1774" height="887">
+      </div>
+    </section>
+
+    <article class="section post-body">
+      <p class="post-lead">Windows 메모장처럼 바로 열어서 쓰고, 왼쪽 목록으로 정리하고, 캡처한 이미지를 붙여 넣을 수 있는 메모 앱. 그런 앱이 하나 있으면 좋겠다는 생각으로 My Memo를 만들었고, 첫 버전 1.0.0을 공개합니다.</p>
+
+      <div class="post-download">
+        <p class="post-download-title">My Memo v1.0.0 내려받기</p>
+        <p class="post-download-desc">Windows 10(21H2 이상) / Windows 11, 64비트 &middot; 무료 &middot; 로그인 없음</p>
+        <div class="post-download-actions">
+          <a class="btn btn-primary" href="/downloads/my-memo/MyMemo_1.0.0_setup.zip" download>설치 파일 + 설명서 (ZIP, 3.7MB)</a>
+          <a class="btn btn-secondary" href="/downloads/my-memo/MyMemo_1.0.0_manual.pdf" download="MyMemo_소개및사용설명서.pdf">사용 설명서만 (PDF, 1.9MB)</a>
+        </div>
+        <p class="post-download-note">ZIP 안에는 설치 파일 <code>My Memo_1.0.0_x64-setup.exe</code>와 소개 및 사용 설명서 PDF가 들어 있습니다. 설치 전에 아래 <a href="#install">설치할 때 알아 둘 점</a>을 먼저 읽어 주세요.</p>
+      </div>
+
+      <h2>메모장과 노션 사이 어딘가</h2>
+      <p>노션이나 원노트는 자료를 체계적으로 정리하기에 좋은 도구입니다. 하지만 모든 메모를 그렇게 정리할 필요는 없었습니다. 문득 떠오른 생각이나 아이디어, 화면을 캡처한 이미지 등을 그저 가볍게 기록하고 싶을 때도 있으니까요.</p>
+      <p><strong>Windows 메모장처럼 간편하게 쓰면서 이미지도 넣고, 여러 메모를 한곳에서 정리할 수는 없을까?</strong> 그리고 내가 기록한 메모가 특정 앱이나 서비스에 종속되지 않았으면 좋겠다는 생각도 들었습니다.</p>
+      <p>별도의 계정이나 데이터베이스 없이 내 PC에 보관하고, 메모장이나 다른 텍스트 편집기에서도 자유롭게 열어볼 수 있도록 메모의 저장 형식은 범용적인 Markdown(.md) 파일로 선택했습니다. 필요하면 HTML로 내보내 브라우저에서도 이미지와 함께 확인할 수 있습니다.</p>
+      <p><strong>가볍게 기록하고, 편하게 정리하고, 내가 기록한 내용을 온전히 내 것으로 보관할 수 있는 메모 앱.</strong> 그런 필요에서 My Memo의 개발을 시작했습니다.</p>
+
+      <figure class="post-figure">
+        <img src="/assets/images/2026-11-22-my-memo-app-image-memo.webp" alt="My Memo 메인 화면: 왼쪽에 개인·업무 폴더와 메모 목록, 오른쪽 본문에 '여행 준비물' 제목과 목록, 바다 풍경 이미지가 들어간 메모" width="1202" height="812" loading="lazy">
+        <figcaption>왼쪽은 폴더와 메모 목록, 오른쪽은 서식 도구 없는 본문. 캡처한 이미지는 Ctrl+V로 바로 들어갑니다.</figcaption>
+      </figure>
+
+      <h2>My Memo가 지키려는 다섯 가지</h2>
+      <h3>1. 즉시 실행, 바로 작성</h3>
+      <p>아이콘을 누르면 약 1초 만에 마지막으로 보던 메모가 열립니다. 제목칸이 따로 없어서 바로 쓰기 시작하면 되고, <strong>첫 줄이 곧 제목이자 파일 이름</strong>이 됩니다. <code>Ctrl+N</code>으로 새 메모를 열었다가 아무것도 쓰지 않고 넘어가면 빈 메모는 남지 않습니다.</p>
+      <h3>2. 메모장 수준의 단순함</h3>
+      <p>굵게, 색상, 글꼴 같은 서식 도구는 일부러 넣지 않았습니다. 다루는 것은 텍스트와 이미지뿐입니다. 대신 <code>#</code> 제목, <code>**굵게**</code>, <code>-</code> 목록 기호를 쓰면 화면에서만 보기 좋게 꾸며 줍니다. 파일에는 입력한 글자 그대로 저장됩니다.</p>
+      <h3>3. 내 데이터는 내 폴더에</h3>
+      <p>메모 1개는 <code>.md</code> 파일 1개입니다. 데이터베이스가 없고, 직접 고른 폴더에 일반 텍스트로 저장됩니다. 앱이 없어져도 메모장으로 열면 내용이 그대로 보입니다.</p>
+      <h3>4. 탐색기 = 앱 목록</h3>
+      <p>앱의 폴더와 메모 구조가 탐색기의 실제 폴더·파일과 똑같습니다. 탐색기에서 파일 이름을 바꾸거나 다른 폴더로 옮기면 앱 목록에도 바로 반영됩니다.</p>
+      <h3>5. 잃어버리지 않음</h3>
+      <p>입력이 1초 멈추면 자동 저장됩니다. 삭제한 메모는 <strong>앱 휴지통(30일) &rarr; Windows 휴지통</strong>으로 두 번 보호하고, 정해 둔 주기마다 저장소 전체를 .zip으로 백업할지 묻습니다.</p>
+
+      <h2>이렇게 사용하세요</h2>
+      <div class="post-figure-row">
+        <figure class="post-figure">
+          <img src="/assets/images/2026-11-22-my-memo-app-overlay.webp" alt="본문 이미지를 눌러 어두운 배경 위에 원본을 크게 띄운 화면, 아래에 배율과 조작 안내" width="1202" height="812" loading="lazy">
+          <figcaption>이미지를 누르면 원본을 크게 봅니다. 휠로 확대·축소합니다.</figcaption>
+        </figure>
+        <figure class="post-figure">
+          <img src="/assets/images/2026-11-22-my-memo-app-search.webp" alt="'메모'로 검색한 결과: 왼쪽에 결과 4개와 폴더 경로, 본문에 일치 부분이 노랗게 강조된 화면" width="1202" height="812" loading="lazy">
+          <figcaption>제목과 본문을 한 번에 검색하고 일치 부분을 강조합니다.</figcaption>
+        </figure>
+        <figure class="post-figure">
+          <img src="/assets/images/2026-11-22-my-memo-app-new-memo.webp" alt="Ctrl+N으로 새 메모를 만든 직후 화면, 본문에 '첫 줄이 제목이 됩니다' 안내" width="1202" height="812" loading="lazy">
+          <figcaption>Ctrl+N 한 번이면 새 메모가 열리고, 첫 줄이 제목이 됩니다.</figcaption>
+        </figure>
+        <figure class="post-figure">
+          <img src="/assets/images/2026-11-22-my-memo-app-trash.webp" alt="앱 휴지통 화면: 삭제한 메모의 원래 위치와 남은 기간, 오른쪽 위 복원 버튼" width="1202" height="812" loading="lazy">
+          <figcaption>지운 메모는 앱 휴지통에서 원래 자리로 복원합니다.</figcaption>
+        </figure>
+      </div>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <thead>
+            <tr><th>기능</th><th>설명</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>캡처 붙여넣기</td><td><code>Win+Shift+S</code>로 캡처하고 <code>Ctrl+V</code>를 누릅니다. 파일 선택과 드래그 앤 드롭도 됩니다.</td></tr>
+            <tr><td>폴더 정리</td><td>폴더는 3단계까지 만들 수 있습니다. 끌어다 놓아 옮기고, 펼침 상태를 기억합니다.</td></tr>
+            <tr><td>검색·정렬</td><td>제목과 본문을 함께 검색합니다. 제목순·생성일순·수정일순으로 정렬합니다.</td></tr>
+            <tr><td>자동 백업</td><td>정한 주기(기본 30일)가 지나면 저장소 전체를 .zip으로 보관합니다(최근 4개).</td></tr>
+            <tr><td>HTML 내보내기·인쇄</td><td>이미지를 품은 .html 파일 하나로 내보내거나, &ldquo;Microsoft Print to PDF&rdquo;로 PDF를 만듭니다.</td></tr>
+            <tr><td>웹 주소 열기</td><td>본문의 <code>https://</code> 주소를 Ctrl+클릭하면 기본 브라우저로 엽니다.</td></tr>
+            <tr><td>외부 변경 감지</td><td>탐색기나 메모장에서 바꾼 내용이 목록과 본문에 자동으로 반영됩니다.</td></tr>
+            <tr><td>완전 오프라인</td><td>계정·광고·분석 도구·자동 업데이트가 없습니다. 앱은 바깥 서버에 아무 요청도 보내지 않습니다.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>기능을 더하는 것보다 <strong>더하지 않을 것을 정하는 데</strong> 시간을 더 썼습니다. 서식 도구, 클라우드 동기화, 태그, 계정은 모두 이번 버전에서 뺐습니다. 메모장보다 조금 더 할 수 있으면서, 메모장만큼 가벼운 상태를 지키고 싶었기 때문입니다.</p>
+
+      <h2>AI와 함께한 일주일</h2>
+      <p>My Memo는 Claude Code와 함께 만들었습니다. 데스크톱 앱 틀은 Tauri 2, 화면은 React와 TypeScript, 파일을 다루는 부분은 Rust로 짰습니다. 저는 PM 역할을 맡아 기획서와 화면설계서를 먼저 쓰고, 작업을 16개 묶음으로 나눠 하나씩 확인하며 진행했습니다. AI가 작업을 끝내면 제가 직접 실행해 보고 승인해야 다음으로 넘어가는 방식입니다.</p>
+      <p>11월 14일 프로젝트를 만들고 11월 21일 v1.0.0 설치 파일을 만들기까지 약 일주일이 걸렸습니다. 마지막에는 메모 1,000개와 이미지를 넣은 상태로 성능을 점검하고, 미리 정해 둔 수용 기준 27개를 모두 확인했습니다.</p>
+
+      <div class="post-table-wrap">
+        <table class="post-table">
+          <thead>
+            <tr><th>항목</th><th>측정값</th><th>목표</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>실행 후 마지막 메모 표시</td><td>약 1초</td><td>2초 이내</td></tr>
+            <tr><td>메모 전환 (최대)</td><td>27ms</td><td>0.2초 이내</td></tr>
+            <tr><td>검색 (결과 885개)</td><td>151ms</td><td>0.3초 이내</td></tr>
+            <tr><td>대기 중 메모리</td><td>96MB</td><td>150MB 이하</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>수치는 개발 PC에서 잰 값이라 사양에 따라 다를 수 있습니다. 직접 써 보면서 아쉬운 점이 생기면 다음 버전에 반영해 나가겠습니다.</p>
+
+      <h2 id="install">설치할 때 알아 둘 점</h2>
+      <ul>
+        <li>ZIP을 풀고 <code>My Memo_1.0.0_x64-setup.exe</code>를 실행합니다.</li>
+        <li>코드 서명을 하지 않은 개인용 설치 파일이라 처음에 &ldquo;Windows의 PC 보호&rdquo;(SmartScreen) 경고가 나올 수 있습니다. <strong>[추가 정보] &rarr; [실행]</strong>을 누르면 됩니다.</li>
+        <li>Windows 11의 <strong>스마트 앱 컨트롤</strong>이 켜진 PC에서는 서명 없는 설치 파일이 실행되지 않습니다. v1.0은 스마트 앱 컨트롤이 꺼진 PC에서 쓸 수 있습니다.</li>
+        <li>화면 표시에 Microsoft Edge WebView2 런타임을 씁니다. Windows 11과 대부분의 Windows 10에는 이미 있고, 없으면 설치 중에 받아 오므로 이때만 인터넷이 필요합니다.</li>
+        <li>처음 실행하면 메모를 저장할 폴더를 고릅니다. 기본 위치는 <code>문서\MyMemo</code>입니다.</li>
+        <li>앱을 제거해도 메모와 백업은 지워지지 않습니다. 새 버전은 설치 파일로 덮어 설치하면 됩니다.</li>
+      </ul>
+      <p>단축키, 백업 요령, 저장 폴더 옮기기, 문제 해결 방법은 <a href="/downloads/my-memo/MyMemo_1.0.0_manual.pdf" download="MyMemo_소개및사용설명서.pdf">소개 및 사용 설명서(PDF)</a>에 자세히 정리해 두었습니다.</p>
+
+      <blockquote class="post-quote">가볍게 기록하고, 내 PC에 저장합니다. 메모장보다 조금 더, 메모 앱보다 조금 덜.</blockquote>
+    </article>
+
+    <ul class="chip-row" style="margin-bottom:40px;">
+      <li class="chip">#MyMemo</li>
+      <li class="chip">#메모앱</li>
+      <li class="chip">#Windows</li>
+      <li class="chip">#바이브코딩</li>
+      <li class="chip">#ClaudeCode</li>
+      <li class="chip">#개인프로젝트</li>
+    </ul>
+
+    <div id="detail-prevnext"></div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="/assets/js/blog-layout.js" defer></script>
+<script src="/assets/js/blog-posts.js" defer></script>
+<script src="/assets/js/blog-postnav.js" defer></script>
+</body>
+</html>
