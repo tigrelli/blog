@@ -5,9 +5,9 @@
     "date": "2026-11-22",
     "category": "경험",
     "tags": ["MyMemo", "메모앱", "스티커메모", "Windows", "바이브코딩", "ClaudeCode", "개인프로젝트"],
-    "summary": "Windows 메모장의 간편함에 왼쪽 폴더 목록과 이미지 붙여넣기를 더한 개인용 메모 앱 My Memo를 소개합니다. v1.1.0에서는 바탕화면 스티커 메모와 알림 영역 실행이 더해졌습니다. 로그인도 인터넷도 필요 없고, 메모는 내 폴더에 .md 파일로 저장됩니다.",
+    "summary": "Windows 메모장의 간편함에 왼쪽 폴더 목록과 이미지 붙여넣기를 더한 개인용 메모 앱 My Memo를 소개합니다. v1.1.0에서 바탕화면 스티커 메모가, v1.2.0에서 메모 고정과 어두운 화면 모드가 더해졌습니다. 로그인도 인터넷도 필요 없고, 메모는 내 폴더에 .md 파일로 저장됩니다.",
     "thumbnail": "/assets/images/2026-11-22-my-memo-app-cover.webp",
-    "readTime": "6분"
+    "readTime": "7분"
   },
   {
     "slug": "2026-11-11-ai-watercolor-shorts",
